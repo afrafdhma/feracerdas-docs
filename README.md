@@ -1,5 +1,5 @@
-# kirimcerdas-docs
+# feracerdas-docs
 
-KirimCerdas technical documentation across API, database, routing, analytics, security, and deployment
+FeraCerdas technical documentation across API, database, routing, analytics, security, and deployment
 
-Part of the KirimCerdas logistics platform.
+Part of the FeraCerdas logistics platform.

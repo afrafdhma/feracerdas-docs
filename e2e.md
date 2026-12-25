@@ -1,6 +1,6 @@
 # Uji End-to-End (E2E)
 
-`db/test_e2e.py` menjalankan seluruh alur KirimCerdas secara otomatis di database sementara yang terisolasi:
+`db/test_e2e.py` menjalankan seluruh alur FeraCerdas secara otomatis di database sementara yang terisolasi:
 
 1. Membuat database PostgreSQL sementara dan menerapkan `001_up.sql`, `002_up.sql`, serta `003_up.sql`.
 2. Membuat akun admin melalui CLI `<api-bin> create-user admin admin`.
